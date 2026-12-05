@@ -1,5 +1,6 @@
 
 import streamlit as st
+import research_v3
 import pandas as pd
 import plotly.express as px
 
@@ -790,6 +791,7 @@ st.html("""
 </script>
 """, unsafe_allow_javascript=True)
 if page == "Главная":
+    st.info("FIRE LAB 3.0: расширенный архив 2024–2025, 15 зон, 1815 обнаружений типа 0 и экспериментальная классификация Random Forest. Новые результаты доступны в разделах региона, метеоанализа и модели ИИ.")
     
     
     import textwrap
@@ -1687,6 +1689,9 @@ elif page == "Казахстан":
     )
 
 elif page == "Костанайская область":
+    research_v3.region()
+    st.divider()
+    st.header("Первоначальное исследование • 2025 (NRT)")
     st.title("Костанайская область")
     st.write(
         "Анализ спутниковых обнаружений тепловых аномалий "
@@ -1946,6 +1951,9 @@ elif page == "Костанайская область":
     )
 
 elif page == "Метеоанализ":
+    research_v3.weather()
+    st.divider()
+    st.header("Первоначальное исследование • 2025 (NRT)")
 
     st.title("Метеорологический анализ")
 
@@ -2399,6 +2407,9 @@ elif page == "Метеоанализ":
     )
 
 elif page == "Модель ИИ":
+    research_v3.model()
+    st.divider()
+    st.header("Первоначальное исследование • 2025 (NRT)")
 
     import joblib
 
